@@ -1,0 +1,6 @@
+{
+  "name": "Arboris: Taller de Árbol de Problemas",
+  "description": "Herramienta interactiva de aprendizaje sobre árboles de problemas con preguntas precargadas en Excel, evaluación colaborativa de hasta 3 estudiantes, calificación automática por fallas y generación de reportes en PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
